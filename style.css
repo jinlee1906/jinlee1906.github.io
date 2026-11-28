@@ -1222,20 +1222,20 @@ a:focus{outline:3px solid rgba(var(--accent-rgb),0.12);outline-offset:3px}
   background: linear-gradient(transparent, rgba(0,0,0,.65));
 }
 /* story view: the photos take the full height below the title */
-:root[data-layout="story"] main #experience .exp-story { flex: 1; align-content: center; }
+:root[data-layout="story"] main :is(#experience, #research) .exp-story { flex: 1; align-content: center; }
 :root[data-layout="story"] main #experience .exp-photo { height: min(calc((100vh - 250px) / 2), 420px); }
 
 /* motion, same as the About/project media: each photo sweeps open and settles, one after the other */
-#experience.will-reveal .exp-photo { clip-path: inset(0 100% 100% 0); }
-#experience.in-view .exp-photo { animation: aboutImageIn 1.6s cubic-bezier(.65,0,.35,1) 0.35s both; }
-#experience.in-view .exp-photo + .exp-photo { animation-delay: 0.7s; }
-#experience.in-view .exp-photo img { animation: aboutImageSettle 2.4s cubic-bezier(.2,.7,.2,1) 0.35s backwards; }
-#experience.in-view .exp-photo + .exp-photo img { animation-delay: 0.7s; }
-:root[data-layout="story"] main #experience.will-reveal > .exp-story { opacity: 1; transform: none; }
-#experience.will-reveal .exp-text > * { opacity: 0; transform: translateX(-40px); transition: opacity 1.1s ease-in-out, transform 1.1s cubic-bezier(.2,.7,.2,1); }
-#experience.in-view .exp-text > * { opacity: 1; transform: none; }
-#experience.in-view .exp-text > :nth-child(1) { transition-delay: 0.5s; }
-#experience.in-view .exp-text > :nth-child(2) { transition-delay: 0.7s; }
+:is(#experience, #research).will-reveal .exp-photo { clip-path: inset(0 100% 100% 0); }
+:is(#experience, #research).in-view .exp-photo { animation: aboutImageIn 1.6s cubic-bezier(.65,0,.35,1) 0.35s both; }
+:is(#experience, #research).in-view .exp-photo + .exp-photo { animation-delay: 0.7s; }
+:is(#experience, #research).in-view .exp-photo img { animation: aboutImageSettle 2.4s cubic-bezier(.2,.7,.2,1) 0.35s backwards; }
+:is(#experience, #research).in-view .exp-photo + .exp-photo img { animation-delay: 0.7s; }
+:root[data-layout="story"] main :is(#experience, #research).will-reveal > .exp-story { opacity: 1; transform: none; }
+:is(#experience, #research).will-reveal .exp-text > * { opacity: 0; transform: translateX(-40px); transition: opacity 1.1s ease-in-out, transform 1.1s cubic-bezier(.2,.7,.2,1); }
+:is(#experience, #research).in-view .exp-text > * { opacity: 1; transform: none; }
+:is(#experience, #research).in-view .exp-text > :nth-child(1) { transition-delay: 0.5s; }
+:is(#experience, #research).in-view .exp-text > :nth-child(2) { transition-delay: 0.7s; }
 
 @media (max-width: 900px) {
   .exp-story { grid-template-columns: 1fr; }
@@ -1244,8 +1244,8 @@ a:focus{outline:3px solid rgba(var(--accent-rgb),0.12);outline-offset:3px}
   :root[data-layout="story"] main #experience .exp-photo { height: auto; flex: 1; }
 }
 @media (prefers-reduced-motion: reduce) {
-  #experience .exp-photo { clip-path: none; }
-  #experience .exp-text > * { opacity: 1; transform: none; }
+  :is(#experience, #research) .exp-photo { clip-path: none; }
+  :is(#experience, #research) .exp-text > * { opacity: 1; transform: none; }
 }
 
 /* =========================================
@@ -1378,7 +1378,7 @@ a:focus{outline:3px solid rgba(var(--accent-rgb),0.12);outline-offset:3px}
    covers them (text over a number is fine), and no separator lines between segments
    ========================================= */
 :root[data-layout="story"] main .panel.is-flipped[data-mark]::before,
-:root[data-layout="story"] main #experience[data-mark]::before { right: auto; left: 0; }
+:root[data-layout="story"] main :is(#experience, #research)[data-mark]::before { right: auto; left: 0; }
 :root[data-layout="story"] main .panel > h1::after { display: none; }
 :root[data-layout="story"] main .panel > h1 { padding-bottom: 0; }
 :root[data-layout="story"] .site-footer { border-top: none; }
@@ -1552,11 +1552,11 @@ html.hero-in .hex-background { animation: heroFade 1.8s ease 0.3s backwards; }
 .project-page .club-facts .fact-role { font-weight: 700; }
 
 /* story view: the Experience write-up scales with the screen to fill the page */
-:root[data-layout="story"] main #experience .entry-title { font-size: clamp(1.15rem, 3.6vh, 2.4rem); }
-:root[data-layout="story"] main #experience .entry-role { font-size: clamp(1rem, 2.9vh, 1.85rem); }
-:root[data-layout="story"] main #experience .entry-meta { font-size: clamp(0.92rem, 2.4vh, 1.5rem); }
-:root[data-layout="story"] main #experience .entry-points li { font-size: clamp(1rem, 2.9vh, 1.85rem); line-height: 1.55; }
-:root[data-layout="story"] main #experience .entry-head { margin-bottom: 2vh; }
+:root[data-layout="story"] main :is(#experience, #research) .entry-title { font-size: clamp(1.15rem, 3.6vh, 2.4rem); }
+:root[data-layout="story"] main :is(#experience, #research) .entry-role { font-size: clamp(1rem, 2.9vh, 1.85rem); }
+:root[data-layout="story"] main :is(#experience, #research) .entry-meta { font-size: clamp(0.92rem, 2.4vh, 1.5rem); }
+:root[data-layout="story"] main :is(#experience, #research) .entry-points li { font-size: clamp(1rem, 2.9vh, 1.85rem); line-height: 1.55; }
+:root[data-layout="story"] main :is(#experience, #research) .entry-head { margin-bottom: 2vh; }
 
 /* About: the path to CMU (GSU + Emory -> UGA -> CMU), logos joined by lines that draw themselves in */
 .transfer {
@@ -1861,3 +1861,25 @@ html.hero-in .hex-background { animation: heroFade 1.8s ease 0.3s backwards; }
   :root[data-layout="story"] main .transfer { margin: 2px 0 12px; }
   :root[data-layout="story"] main .about-links { margin-top: 10px; }
 }
+
+/* =========================================
+   RESEARCH: the write-up beside a lab video and a photo of the molds, both portrait, so
+   they sit side by side at the full height below the title (layout and motion shared with
+   Experience)
+   ========================================= */
+.research-media { flex-direction: row; }
+.research-media .exp-photo { aspect-ratio: 3 / 4; }
+.research-media .exp-photo.is-video { aspect-ratio: 9 / 16; }
+.exp-photo video { display: block; width: 100%; height: 100%; object-fit: cover; }
+:root[data-layout="story"] main #research .exp-photo { height: min(calc(100vh - 250px), 760px); }
+#research.in-view .exp-photo video { animation: aboutImageSettle 2.4s cubic-bezier(.2,.7,.2,1) 0.35s backwards; }
+@media (max-width: 900px) {
+  :root[data-layout="story"] main #research .exp-photo { height: auto; flex: 1; }
+}
+/* the text column is narrow beside the media: date and place sit under the role */
+#research .entry-head { flex-direction: column; align-items: flex-start; gap: 0.6vh; }
+#research .entry-meta { align-items: flex-start; text-align: left; }
+
+/* entrances that start off to the side (directory entries slide in from 80px right) must
+   not widen the page into a sideways scroll */
+main { overflow-x: clip; }
