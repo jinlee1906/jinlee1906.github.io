@@ -1771,7 +1771,7 @@ html.hero-in .hex-background { animation: heroFade 1.8s ease 0.3s backwards; }
 .pindex-item:nth-child(even) a { flex-direction: row; text-align: left; }
 .pindex-num {
   flex: none;
-  font-size: clamp(2.6rem, min(40vh / var(--n, 4), 6vw), 8rem);
+  font-size: clamp(2.6rem, min(40vh / max(var(--n, 4), 4), 6vw), 8rem);
   font-weight: 700;
   line-height: 0.9;
   color: transparent;
@@ -1787,10 +1787,10 @@ html.hero-in .hex-background { animation: heroFade 1.8s ease 0.3s backwards; }
 }
 .pindex-title {
   align-self: flex-end;
-  font-size: clamp(1.5rem, min(17.6vh / var(--n, 4), 2.6vw), 3.2rem);
+  font-size: clamp(1.5rem, min(17.6vh / max(var(--n, 4), 4), 2.6vw), 3.2rem);
   font-weight: 700;
   line-height: 1.05;
-  white-space: nowrap;
+  text-wrap: balance;   /* a name too long for its half of the page wraps onto two even lines */
   color: var(--text-strong);
   background: linear-gradient(var(--accent), var(--accent)) no-repeat 100% 100% / 0% 2px;
   padding-bottom: 4px;
