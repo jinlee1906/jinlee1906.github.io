@@ -28,21 +28,21 @@
 
 :root[data-theme="light"]{
   color-scheme:light;
-  --page-bg:#faf7f5;
-  --content-bg:#fffdfc;
-  --sidebar-bg:#f3eeec;
-  --card-bg:#ffffff;
-  --card-hover-bg:#fff4f7;
+  --page-bg:#f5ecdb;
+  --content-bg:#f9f2e4;
+  --sidebar-bg:#efe4d0;
+  --card-bg:#fcf6ea;
+  --card-hover-bg:#fbeae3;
   --accent:#ed7a9e;
   --accent-rgb:237,122,158;
   --accent-strong:#d9587f;
-  --accent-text:#ba4068;     /* >=4.5:1 on every light surface (small text) */
-  --accent-text-lg:#d8608b;  /* >=3:1 on every light surface (headings, large text) */
+  --accent-text:#ab3860;     /* >=4.5:1 on every light surface (small text) */
+  --accent-text-lg:#d0527f;  /* >=3:1 on every light surface (headings, large text) */
   --text:#2b2427;
   --text-strong:#1a1416;
-  --muted:#7d7478;
+  --muted:#6e6462;
   --overlay-rgb:0,0,0;
-  --shadow-color:rgba(60,30,40,0.08);
+  --shadow-color:rgba(70,45,20,0.10);
   --logo-filter:brightness(0) opacity(0.7);
 }
 *{box-sizing:border-box}
