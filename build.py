@@ -224,7 +224,7 @@ SITE_FOOTER = f"""    <footer class="site-footer">
       <span class="footer-links">
         <a href="mailto:jinlee2@andrew.cmu.edu">Email</a>
         <a href="https://www.linkedin.com/in/wenjinlee/" target="_blank" rel="noopener">LinkedIn</a>
-        <a href="https://github.com/jin1906" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://github.com/jinlee1906" target="_blank" rel="noopener">GitHub</a>
         <a href="{asset("files/Jin_Lee_Resume.pdf")}" target="_blank" rel="noopener">Resume</a>
       </span>
     </footer>
@@ -291,7 +291,7 @@ def build_page(page):
   <title>{title}</title>
   <meta name="description" content="{description}">
   <meta name="author" content="Jin Lee">
-  <meta name="theme-color" content="#0a0a0a">
+  <meta name="theme-color" content="#0b0e13">
   <link rel="canonical" href="{url}">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
@@ -304,7 +304,7 @@ def build_page(page):
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
-  <script>(function(d){{d.dataset.layout='story';try{{if(localStorage.getItem('theme')==='light')d.dataset.theme='light';if(localStorage.getItem('layout')==='sidebar')d.dataset.layout='sidebar'}}catch(e){{}}}})(document.documentElement)</script>
+  <script>(function(d){{d.dataset.layout='story';try{{if(localStorage.getItem('theme')==='light'){{d.dataset.theme='light';d.querySelector('meta[name=theme-color]').content='#efebe6'}}if(localStorage.getItem('layout')==='sidebar')d.dataset.layout='sidebar'}}catch(e){{}}}})(document.documentElement)</script>
   {LOADER_HEAD_SCRIPT if is_home else ""}{CLARITY}<link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&display=swap">
