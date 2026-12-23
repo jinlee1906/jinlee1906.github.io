@@ -39,6 +39,9 @@ PAGES = [
     {"file": "bananas.html", "title": "Bananas Bananas Bananas!",
      "description": "AAS and titration experiments measuring potassium concentration in bananas.",
      "sidebar": "project", "hex_count": 6},
+    {"file": "thermalsleeve.html", "title": "Thermal Sleeve: 06-323",
+     "description": "Thermal sleeve project for 06-323 Heat and Mass Transfer by Jin Lee.",
+     "sidebar": "project", "hex_count": 6},
     {"file": "oc.html", "title": "CMU Orientation Counselor",
      "description": "CMU Orientation Counselor experience — Jin Lee.",
      "sidebar": "project", "hex_count": 6},
@@ -106,7 +109,7 @@ MOTIFS = [
 
 # Projects and clubs shown as full chapters on the homepage, in order. Each chapter is the
 # same content/<file> that builds the standalone page, minus its "Back to ..." link.
-PROJECT_CHAPTERS = ["perfume.html", "brandstorm.html", "venturiflowmeter.html", "bananas.html"]
+PROJECT_CHAPTERS = ["perfume.html", "brandstorm.html", "venturiflowmeter.html", "bananas.html", "thermalsleeve.html"]
 CLUB_CHAPTERS = ["oc.html", "ssa.html", "tcl.html"]
 
 
@@ -117,6 +120,7 @@ DIRECTORY_TAGLINES = {
     "brandstorm.html": "Emoi, a wearable that dispenses a calming fragrance",
     "venturiflowmeter.html": "CAD and COMSOL for a 3D-printed artery flow meter",
     "bananas.html": "Measuring potassium by titration and AAS",
+    "thermalsleeve.html": "Keeping a hot drink warm in a breeze",
     "oc.html": "First-year and transfer orientation counselor",
     "ssa.html": "President",
     "tcl.html": "Representative for SSA",

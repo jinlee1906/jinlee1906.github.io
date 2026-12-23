@@ -25,7 +25,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&display=swap">
-  <link rel="stylesheet" href="style.css?v=d391c6dd">
+  <link rel="stylesheet" href="style.css?v=40bf33c3">
   <link rel="stylesheet" href="hexagons.css?v=0e62f196">
   <link rel="stylesheet" href="loader.css?v=c57a6fd0">
   <script src="script.js?v=46b50603" defer></script>
@@ -347,7 +347,7 @@
       </section>
 
       <!-- ===== PROJECTS: a directory page, then one full chapter per project, both inlined by build.py from content/<project>.html ===== -->
-<section id="projects" class="panel project-index" data-nav="projects" style="--n:4">
+<section id="projects" class="panel project-index" data-nav="projects" style="--n:5">
         <h1>Projects</h1>
         <ol class="pindex">
           <li class="pindex-item" style="--i:0">
@@ -390,11 +390,21 @@
               </span>
             </a>
           </li>
+          <li class="pindex-item" style="--i:4">
+            <a href="#project-thermalsleeve">
+              <span class="pindex-num" aria-hidden="true">05</span>
+              <span class="pindex-body">
+                <span class="pindex-label">Project 5</span>
+                <span class="pindex-title">Thermal Sleeve</span>
+                <span class="pindex-tag">Keeping a hot drink warm in a breeze</span>
+              </span>
+            </a>
+          </li>
         </ol>
       </section>
 
             <section id="project-perfume" class="panel project-page project-chapter" data-nav="projects">
-        <p class="chapter-kicker">Project 01 / 04</p>
+        <p class="chapter-kicker">Project 01 / 05</p>
         <h1>Perfumery</h1>
         <div class="project-story">
           <figure class="project-media is-video">
@@ -424,7 +434,7 @@
       </section>
 
       <section id="project-brandstorm" class="panel project-page project-chapter is-flipped" data-nav="projects">
-        <p class="chapter-kicker">Project 02 / 04</p>
+        <p class="chapter-kicker">Project 02 / 05</p>
         <h1>L'Oréal Brandstorm</h1>
         <div class="project-story">
           <figure class="project-media is-drawing">
@@ -441,7 +451,7 @@
       </section>
 
       <section id="project-venturiflowmeter" class="panel project-page project-chapter" data-nav="projects">
-        <p class="chapter-kicker">Project 03 / 04</p>
+        <p class="chapter-kicker">Project 03 / 05</p>
         <h1>Venturi Flow Meter: 06-261</h1>
         <div class="project-story">
           <figure class="project-media is-drawing is-gallery">
@@ -463,7 +473,7 @@
       </section>
 
       <section id="project-bananas" class="panel project-page project-chapter is-flipped" data-nav="projects">
-        <p class="chapter-kicker">Project 04 / 04</p>
+        <p class="chapter-kicker">Project 04 / 05</p>
         <h1>Bananas Bananas Bananas!</h1>
         <div class="project-story">
           <figure class="project-media is-video">
@@ -481,6 +491,28 @@
               <img src="images/bananas-slide-titration.jpg" alt="Slide: titration method, from matrix removal with sodium hydroxide to titrand preparation with sodium tetraphenylborate and a bromophenol blue endpoint">
               <img src="images/bananas-slide-error-analysis.jpg" alt="Slide: error analysis with standard addition calibration curves for unripe bananas, ripe bananas, and plantains">
             </figure>
+          </div>
+        </div>
+      </section>
+
+      <section id="project-thermalsleeve" class="panel project-page project-chapter" data-nav="projects">
+        <p class="chapter-kicker">Project 05 / 05</p>
+        <h1>Thermal Sleeve: 06-323</h1>
+        <div class="project-story">
+          <figure class="project-media is-drawing is-gallery">
+            <img src="images/thermal-forced-sleeve.png" alt="Plot of water temperature over 10 minutes in the sleeved can under forced convection, COMSOL against experiment">
+            <img src="images/thermal-natural-bare.png" alt="Plot of water temperature over 10 minutes in the bare can under natural convection, COMSOL against experiment">
+          </figure>
+          <div class="project-text">
+            <p class="project-summary">A reusable sleeve cut from a polyester ski layer to keep a hot drink warm on the walk to class. Our team of four measured how fast hot water cooled in sleeved and bare cans, in still and moving air, and compared it with COMSOL.</p>
+            <h2>What did we find?</h2>
+            <ul>
+              <li>The sleeve cut the overall heat transfer coefficient by 13.2% in still air and by 37.7% in moving air.</li>
+              <li>Over 10 minutes, it cut the water's temperature drop by 0.47 °C in still air and 3.39 °C in moving air.</li>
+              <li>Our COMSOL model matched these trends, with final temperatures within 0.64% of experiment.</li>
+            </ul>
+            <h2>Why does this work?</h2>
+            <p>The sleeve adds a layer that heat must conduct through. Moving air thins the boundary layer and lowers the air-side resistance, so the sleeve makes up more of the total resistance and helps most in a breeze.</p>
           </div>
         </div>
       </section>

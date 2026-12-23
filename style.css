@@ -1727,7 +1727,7 @@ html.hero-in .hex-background { animation: heroFade 1.8s ease 0.3s backwards; }
   position: relative;
   display: flex;
   flex-direction: column;
-  gap: clamp(4px, 1.4vh, 20px);
+  gap: clamp(4px, 5.6vh / max(var(--n, 4), 4), 20px);
   margin: 0;
   padding: 0;
   list-style: none;
@@ -1764,14 +1764,14 @@ html.hero-in .hex-background { animation: heroFade 1.8s ease 0.3s backwards; }
   flex-direction: row-reverse;
   align-items: center;
   gap: clamp(14px, 2vw, 36px);
-  padding: 1.2vh clamp(28px, 3.4vw, 64px);
+  padding: calc(4.8vh / max(var(--n, 4), 4)) clamp(28px, 3.4vw, 64px);
   color: var(--text);
   text-align: right;
 }
 .pindex-item:nth-child(even) a { flex-direction: row; text-align: left; }
 .pindex-num {
   flex: none;
-  font-size: clamp(2.6rem, min(40vh / max(var(--n, 4), 4), 6vw), 8rem);
+  font-size: clamp(2rem, min(40vh / max(var(--n, 4), 4), 6vw), 8rem);
   font-weight: 700;
   line-height: 0.9;
   color: transparent;
@@ -1787,7 +1787,7 @@ html.hero-in .hex-background { animation: heroFade 1.8s ease 0.3s backwards; }
 }
 .pindex-title {
   align-self: flex-end;
-  font-size: clamp(1.5rem, min(17.6vh / max(var(--n, 4), 4), 2.6vw), 3.2rem);
+  font-size: clamp(1.25rem, min(17.6vh / max(var(--n, 4), 4), 2.6vw), 3.2rem);
   font-weight: 700;
   line-height: 1.05;
   text-wrap: balance;   /* a name too long for its half of the page wraps onto two even lines */
@@ -1797,7 +1797,7 @@ html.hero-in .hex-background { animation: heroFade 1.8s ease 0.3s backwards; }
   transition: background-size .45s cubic-bezier(.2,.7,.2,1), color .3s ease;
 }
 .pindex-item:nth-child(even) .pindex-title { align-self: flex-start; background-position: 0 100%; }
-.pindex-tag { font-size: clamp(0.85rem, min(1.8vh, 1.1vw), 1.1rem); color: var(--muted); }
+.pindex-tag { font-size: clamp(0.8rem, min(1.8vh, 1.1vw), 1.1rem); color: var(--muted); }
 .pindex-item a:hover .pindex-num,
 .pindex-item a:focus-visible .pindex-num { color: var(--accent); }
 .pindex-item a:hover .pindex-title,
