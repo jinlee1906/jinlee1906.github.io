@@ -48,6 +48,9 @@ PAGES = [
     {"file": "ssa.html", "title": "CMU SSA - Singapore Students Association",
      "description": "CMU Singapore Students Association — Jin Lee.",
      "sidebar": "project", "hex_count": 6},
+    {"file": "booth.html", "title": "CMU Booth",
+     "description": "CMU Booth, Overall Chair — Jin Lee.",
+     "sidebar": "project", "hex_count": 6},
     {"file": "tcl.html", "title": "Tartan Cultural League",
      "description": "Tartan Cultural League — Jin Lee.",
      "sidebar": "project", "hex_count": 6},
@@ -110,7 +113,7 @@ MOTIFS = [
 # Projects and clubs shown as full chapters on the homepage, in order. Each chapter is the
 # same content/<file> that builds the standalone page, minus its "Back to ..." link.
 PROJECT_CHAPTERS = ["perfume.html", "brandstorm.html", "venturiflowmeter.html", "bananas.html", "thermalsleeve.html"]
-CLUB_CHAPTERS = ["oc.html", "ssa.html", "tcl.html"]
+CLUB_CHAPTERS = ["oc.html", "ssa.html", "booth.html", "tcl.html"]
 
 
 # directory pages (ahead of the project and club chapters): one line under each name, and a
@@ -123,6 +126,7 @@ DIRECTORY_TAGLINES = {
     "thermalsleeve.html": "Keeping a hot drink warm in a breeze",
     "oc.html": "First-year and transfer orientation counselor",
     "ssa.html": "President",
+    "booth.html": "Overall Chair",
     "tcl.html": "Representative for SSA",
 }
 DIRECTORY_NAMES = {

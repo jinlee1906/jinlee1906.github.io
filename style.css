@@ -1357,6 +1357,8 @@ a:focus{outline:3px solid rgba(var(--accent-rgb),0.12);outline-offset:3px}
   padding: 9%;
   background: #fff;
 }
+/* a round logo with its own background needs no white card behind it */
+.project-media.is-logo.is-round { padding: 0; background: none; border: 0; box-shadow: none; }
 .project-page .project-media.is-logo img { width: 100%; height: 100%; max-height: none; object-fit: contain; }
 :root[data-layout="story"] main .project-chapter .project-media.is-logo { width: min(100%, calc(100vh - 290px), 480px); }
 :root[data-layout="story"] main .project-chapter .project-media.is-logo img { max-height: none; }
