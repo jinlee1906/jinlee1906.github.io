@@ -1,15 +1,16 @@
-/* Two themes: dark (default, gold accent) and light (Pantone 16-2124 TCX Pink Carnation accent) */
+/* Two themes: dark (default, grey-blue with gold accent) and light (Pantone 16-2124 TCX Pink Carnation accent) */
 .section-title {
   color: var(--accent-text-lg);
 }
 
 :root{
   color-scheme:dark;
-  --page-bg:#0a0a0a;
-  --content-bg:#111111;
-  --sidebar-bg:#161616;
-  --card-bg:#1a1a1a;
-  --card-hover-bg:#222222;
+  /* cool, very dark grey-blue surfaces */
+  --page-bg:#0b0e13;
+  --content-bg:#10141b;
+  --sidebar-bg:#141922;
+  --card-bg:#171d27;
+  --card-hover-bg:#1f2633;
   --card-border:rgba(var(--overlay-rgb),0.05);
   --accent:#d4a24c;
   --accent-rgb:212,162,76;
@@ -19,7 +20,7 @@
   --accent-text-lg:var(--accent);
   --text:#e8e4de;
   --text-strong:#ffffff;
-  --muted:#8a867f;
+  --muted:#8b919b;  /* cool gray to sit on the blue; >=4.5:1 on every dark surface */
   --overlay-rgb:255,255,255;
   --shadow-color:rgba(0,0,0,0.4);
   --logo-filter:brightness(0) invert(1) opacity(0.85);
@@ -28,11 +29,12 @@
 
 :root[data-theme="light"]{
   color-scheme:light;
-  --page-bg:#f5ecdb;
-  --content-bg:#f9f2e4;
-  --sidebar-bg:#efe4d0;
-  --card-bg:#fcf6ea;
-  --card-hover-bg:#fbeae3;
+  /* creamy greige (white-gray-brown) surfaces; text and accent tokens below still meet AA on each */
+  --page-bg:#efebe6;
+  --content-bg:#f6f3ef;
+  --sidebar-bg:#eae5de;
+  --card-bg:#fbf9f6;
+  --card-hover-bg:#f8efec;
   --accent:#ed7a9e;
   --accent-rgb:237,122,158;
   --accent-strong:#d9587f;
@@ -63,7 +65,7 @@ nav{margin-top:8px;display:flex;flex-direction:column;gap:12px}
 nav a{padding:8px 12px;border-radius:6px;color:var(--text);font-weight:400;transition:all .2s ease;position:relative}
 nav a:hover{color:var(--accent-text);padding-left:14px}
 nav a.active{color:var(--accent-text);background:rgba(var(--accent-rgb),0.12);padding-left:14px;box-shadow:inset 4px 0 0 var(--accent)}
-nav a:focus{outline:3px solid rgba(var(--accent-rgb),0.12)}
+nav a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 .profile-card{background:rgba(var(--overlay-rgb),0.03);border:1px solid rgba(var(--accent-rgb),0.08);border-radius:20px;padding:18px 18px 14px;display:flex;flex-direction:column;gap:18px;margin-bottom:24px}
 .profile-card-top{display:flex;align-items:center;gap:14px}
 .profile-card-avatar{width:72px;height:72px;border-radius:50%;overflow:hidden;border:2px solid var(--accent);box-shadow:0 0 0 8px rgba(var(--accent-rgb),0.08)}
@@ -142,7 +144,7 @@ nav a:focus{outline:3px solid rgba(var(--accent-rgb),0.12)}
 .in-view{opacity:1;transform:none}
 @media (max-width:1024px){.project-grid{grid-template-columns:repeat(2,1fr)}.layout{grid-template-columns:220px 1fr}.sidebar{padding:28px 16px}}
 @media (max-width:768px){.layout{grid-template-columns:1fr}.sidebar{position:relative;height:auto;width:100%;border-right:none;border-bottom:1px solid rgba(var(--overlay-rgb),0.03)}.project-grid{grid-template-columns:1fr}.content{padding:24px}}
-a:focus{outline:3px solid rgba(var(--accent-rgb),0.12);outline-offset:3px}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:2px}
 
 #research, #education {
   min-height: 50vh;

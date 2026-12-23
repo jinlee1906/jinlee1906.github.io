@@ -220,6 +220,8 @@ document.addEventListener('DOMContentLoaded',()=>{
     const goLight=root.dataset.theme!=='light';
     if(goLight) root.dataset.theme='light'; else delete root.dataset.theme;
     try{localStorage.setItem('theme',goLight?'light':'dark')}catch(e){}
+    const bar=document.querySelector('meta[name=theme-color]');
+    if(bar) bar.content=goLight?'#efebe6':'#0b0e13';  // phone browser bar matches the page
   })
 
   // story view (full-screen chapters, no sidebar) vs sidebar view; saved choice is applied in <head>
