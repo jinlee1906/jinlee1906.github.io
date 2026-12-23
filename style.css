@@ -1644,7 +1644,8 @@ html.hero-in .hex-background { animation: heroFade 1.8s ease 0.3s backwards; }
   border-radius: 0;
 }
 .about-stack img[src*="mascot"] { object-position: 60% 55%; }
-.about-stack img[src*="gym"] { object-position: center 45%; }
+.about-stack img[src*="camera"] { object-position: center 45%; }
+.about-stack img[src*="night"] { object-position: 47% center; }
 .photo-bars {
   position: absolute;
   left: 14px;
